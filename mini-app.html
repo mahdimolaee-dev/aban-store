@@ -435,14 +435,34 @@ let payMethod = 'wallet';
 let topupAmount = TOPUP_PRESETS[0];
 let activeCategory = 'all';
 
+function showSending() {
+  let el = document.getElementById('sending-overlay');
+  if (!el) {
+    el = document.createElement('div');
+    el.id = 'sending-overlay';
+    el.style.cssText = 'position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:rgba(15,20,24,.88);color:#fff;font-family:inherit;font-size:16px;font-weight:700;text-align:center;padding:24px;';
+    el.textContent = '⏳ در حال ارسال سفارش… لطفاً صبر کن';
+    document.body.appendChild(el);
+  }
+  el.style.display = 'flex';
+}
+
 function sendToBot(payload) {
   if (!tg || typeof tg.sendData !== 'function') {
     byId('tg-warning').classList.remove('hidden');
     window.scrollTo(0, 0);
     return;
   }
-  tg.sendData(JSON.stringify(payload));
-  setTimeout(() => { try { tg.close(); } catch (e) {} }, 300);
+  try { tg.sendData(JSON.stringify(payload)); }
+  catch (e) {
+    byId('tg-warning').classList.remove('hidden');
+    window.scrollTo(0, 0);
+    return;
+  }
+  // به تلگرام فرصت بده داده را بفرستد؛ بستن زودهنگام (۳۰۰ms قبلی)
+  // روی اتصال کند، ارسال را ناتمام می‌گذاشت و سفارش به بات نمی‌رسید.
+  showSending();
+  setTimeout(() => { try { tg.close(); } catch (e) {} }, 1500);
 }
 
 function showView(id) {
