@@ -1,0 +1,685 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آبان استور — فروشگاه اشتراک</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-cyan': '#0EA5E9',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'light-primary': '#006591',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0EA5E9',
+        'light-on-primary-container': '#003751',
+        'light-secondary': '#3C627D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B8DFFE',
+        'light-on-secondary-container': '#3D637D',
+        'light-tertiary': '#8A5100',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DE8712',
+        'light-on-tertiary-container': '#4D2B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FAFF',
+        'light-on-background': '#171C20',
+        'light-surface': '#F6FAFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F4FA',
+        'light-surface-container': '#EAEEF4',
+        'light-surface-container-high': '#E4E8EE',
+        'light-surface-container-highest': '#DEE3E9',
+        'light-on-surface': '#171C20',
+        'light-on-surface-variant': '#3E4850',
+        'light-outline': '#6E7881',
+        'light-outline-variant': '#BEC8D2',
+        'dark-primary': '#89CEFF',
+        'dark-on-primary': '#00344D',
+        'dark-primary-container': '#0EA5E9',
+        'dark-on-primary-container': '#003751',
+        'dark-secondary': '#A5CBE9',
+        'dark-on-secondary': '#04344C',
+        'dark-secondary-container': '#234B64',
+        'dark-on-secondary-container': '#C9E6FF',
+        'dark-tertiary': '#FFB86E',
+        'dark-on-tertiary': '#492900',
+        'dark-tertiary-container': '#693C00',
+        'dark-on-tertiary-container': '#FFDCBD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1418',
+        'dark-on-background': '#DEE3E9',
+        'dark-surface': '#0F1418',
+        'dark-surface-container-lowest': '#0A0F13',
+        'dark-surface-container-low': '#171C20',
+        'dark-surface-container': '#1B2024',
+        'dark-surface-container-high': '#252B2F',
+        'dark-surface-container-highest': '#30353A',
+        'dark-on-surface': '#DEE3E9',
+        'dark-on-surface-variant': '#BEC8D2',
+        'dark-outline': '#88929B',
+        'dark-outline-variant': '#3E4850',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+
+  <script src="https://telegram.org/js/telegram-web-app.js"></script></head>
+<body class="bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary-container dark:selection:bg-dark-primary-container selection:text-light-on-primary-container dark:selection:text-dark-on-primary-container">
+
+  <div class="min-h-screen w-full max-w-md mx-auto bg-light-surface dark:bg-dark-surface flex flex-col relative">
+
+    <!-- Sticky App Header -->
+    <header class="sticky top-0 z-30 bg-light-surface dark:bg-dark-surface border-b border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <img src="data:image/jpeg;base64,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" alt="لوگوی آبان استور" class="w-10 h-10 rounded-md object-cover border border-light-outline-variant dark:border-dark-outline-variant shrink-0">
+        <div class="flex flex-col min-w-0">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">آبان استور</span>
+            <span class="material-symbols-outlined text-body-md text-light-primary dark:text-dark-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">verified</span>
+          </div>
+          <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">فروشگاه اشتراک • تحویل در تلگرام</span>
+        </div>
+      </div>
+      <button id="theme-toggle-btn" type="button" aria-label="تغییر تم روشن و تیره" class="inline-flex items-center justify-center w-10 h-10 rounded-md bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary shrink-0">
+        <span id="theme-toggle-icon" class="material-symbols-outlined text-title-lg" aria-hidden="true">light_mode</span>
+      </button>
+    </header>
+
+    <!-- Outside-Telegram warning (shown only when WebApp is unavailable) -->
+    <div id="tg-warning" class="hidden mx-page-margin mt-gutter-md rounded-md bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container px-gutter-md py-gutter-sm text-body-sm font-body">
+      این فروشگاه باید از داخل تلگرام و از طریق بات باز شود تا سفارش ثبت شود.
+    </div>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg pb-28 flex flex-col gap-section">
+
+      <!-- ============ VIEW: CATALOG ============ -->
+      <div class="view" id="view-catalog">
+        <!-- Wallet card -->
+        <section aria-label="کیف پول" class="flex flex-col gap-gutter-md">
+          <div class="w-full rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">موجودی کیف پول</span>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span id="wallet-balance" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">—</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">تومان</span>
+              </div>
+            </div>
+            <button type="button" onclick="showView('topup')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label hover:bg-light-primary dark:hover:bg-dark-primary hover:text-light-on-primary dark:hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span class="font-label text-label-lg">افزایش موجودی</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Search & Category Filters -->
+        <section aria-label="جستجو و دسته‌بندی" class="flex flex-col gap-gutter-md mt-section">
+          <form id="store-search-form" role="search" class="w-full flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant focus-within:border-light-primary dark:focus-within:border-dark-primary transition-colors duration-state-change">
+            <button type="submit" aria-label="جستجو" class="inline-flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+            </button>
+            <input id="search-input" type="search" aria-label="جستجوی اشتراک" placeholder="جستجوی ChatGPT، کلود، اسپاتیفای..." class="w-full bg-transparent border-0 p-0 text-body-md font-body text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:ring-0">
+          </form>
+          <div role="group" aria-label="فیلتر دسته‌بندی محصولات" class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar py-gutter-xs">
+          <button data-category="all" aria-pressed="true" type="button" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"><span data-design-text-token="label-lg" class="font-label text-label-lg">همه محصولات</span></button>
+          <button data-category="ai" aria-pressed="false" type="button" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"><span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">auto_awesome</span><span data-design-text-token="label-lg" class="font-label text-label-lg">هوش مصنوعی</span></button>
+          <button data-category="design" aria-pressed="false" type="button" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"><span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">palette</span><span data-design-text-token="label-lg" class="font-label text-label-lg">طراحی و ویدیو</span></button>
+          <button data-category="fun" aria-pressed="false" type="button" class="category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary"><span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">music_note</span><span data-design-text-token="label-lg" class="font-label text-label-lg">سرگرمی و موزیک</span></button>
+          </div>
+        </section>
+
+        <!-- Product Catalog -->
+        <section aria-label="لیست اشتراک‌ها" class="flex flex-col gap-gutter-md mt-section">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">اشتراک‌های محبوب</h2>
+            <span id="product-count-label" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums"></span>
+          </div>
+          <div id="products-grid" class="grid grid-cols-1 gap-gutter-md"></div>
+        </section>
+
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-center pt-gutter-md">
+          فروشگاه واقعی آبان استور — سفارش‌ها مستقیم به ربات می‌رسد؛ پرداخت از کیف پول یا کارت‌به‌کارت با تأیید ادمین انجام می‌شود.
+        </p>
+      </div>
+
+      <!-- ============ VIEW: DETAIL ============ -->
+      <div class="view hidden" id="view-detail">
+        <button type="button" onclick="showView('catalog')" class="inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary font-label py-gutter-xs">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          <span class="font-label text-label-lg">بازگشت به فروشگاه</span>
+        </button>
+        <section aria-label="معرفی محصول" class="mt-gutter-md">
+          <article class="w-full rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-12 h-12 rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-primary/40 dark:border-dark-primary/40 flex items-center justify-center shrink-0">
+                  <span id="detail-icon" class="material-symbols-outlined text-display-lg-mobile text-light-primary dark:text-dark-primary" aria-hidden="true">psychology</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h1 id="detail-name" class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface"></h1>
+                  <p id="detail-desc" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant"></p>
+                </div>
+              </div>
+              <span class="shrink-0 inline-flex items-center px-gutter-sm py-gutter-xs rounded-md bg-success text-on-success">
+                <span class="font-label text-label-sm">تحویل در تلگرام</span>
+              </span>
+            </div>
+          </article>
+        </section>
+        <section aria-label="ویژگی‌های اشتراک" class="flex flex-col gap-gutter-md mt-section">
+          <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">امکانات این اشتراک</h2>
+          <ul id="detail-features" class="rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md"></ul>
+        </section>
+        <section aria-label="جمع کل و خرید" class="mt-section">
+          <div class="rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">قیمت</span>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span id="detail-price" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums"></span>
+                <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">تومان</span>
+              </div>
+            </div>
+            <button id="detail-buy-btn" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label hover:bg-light-primary dark:hover:bg-dark-primary hover:text-light-on-primary dark:hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+              <span class="font-label text-label-lg">ادامه به پرداخت</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- ============ VIEW: CHECKOUT ============ -->
+      <div class="view hidden" id="view-checkout">
+        <button type="button" onclick="openDetail(currentKey)" class="inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary font-label py-gutter-xs">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          <span class="font-label text-label-lg">بازگشت</span>
+        </button>
+        <section aria-label="مرور سفارش" class="mt-gutter-md">
+          <div class="rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">جزئیات صورت‌حساب</h2>
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span id="checkout-name" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant"></span>
+              <span id="checkout-price" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface tabular-nums"></span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">مبلغ نهایی</span>
+              <div class="flex items-baseline gap-gutter-xs">
+                <span id="checkout-total" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums"></span>
+                <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">تومان</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-label="انتخاب روش پرداخت" class="flex flex-col gap-gutter-md mt-section">
+          <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">روش پرداخت</h2>
+          <div role="radiogroup" aria-label="روش پرداخت" class="grid grid-cols-1 gap-gutter-sm">
+            <button type="button" role="radio" aria-checked="true" data-method="wallet" class="payment-option w-full rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border-2 border-light-primary dark:border-dark-primary p-gutter-md flex items-center justify-between gap-gutter-md text-right transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="material-symbols-outlined text-headline-lg-mobile text-light-primary dark:text-dark-primary shrink-0" aria-hidden="true">account_balance_wallet</span>
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">پرداخت از کیف پول</span>
+                  <span id="wallet-sub" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">موجودی کیف پول کسر می‌شود؛ سریع‌ترین راه</span>
+                </div>
+              </div>
+              <span class="payment-check material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
+            </button>
+            <button type="button" role="radio" aria-checked="false" data-method="card" class="payment-option w-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md text-right hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="material-symbols-outlined text-headline-lg-mobile text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" aria-hidden="true">receipt</span>
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">کارت‌به‌کارت + ارسال رسید</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">شماره کارت در چت بات می‌آید؛ رسید را همان‌جا بفرست تا ادمین تأیید کند</span>
+                </div>
+              </div>
+              <span class="payment-check material-symbols-outlined text-title-lg text-light-outline-variant dark:text-dark-outline-variant shrink-0" aria-hidden="true">radio_button_unchecked</span>
+            </button>
+          </div>
+          <p id="wallet-note" class="hidden font-body text-body-sm text-light-tertiary dark:text-dark-tertiary"></p>
+        </section>
+        <section aria-label="تأیید و پرداخت" class="flex flex-col gap-gutter-sm mt-section">
+          <button id="confirm-buy-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label hover:bg-light-primary dark:hover:bg-dark-primary hover:text-light-on-primary dark:hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+            <span id="confirm-buy-label" class="font-label text-label-lg tabular-nums">ثبت سفارش</span>
+          </button>
+          <div class="flex items-center justify-center gap-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span class="material-symbols-outlined text-body-md text-light-primary dark:text-dark-primary" aria-hidden="true">verified_user</span>
+            <span class="font-body text-body-sm">سفارش در چت بات ثبت می‌شود و ادمین تحویل می‌دهد</span>
+          </div>
+        </section>
+      </div>
+
+      <!-- ============ VIEW: TOPUP ============ -->
+      <div class="view hidden" id="view-topup">
+        <button type="button" onclick="showView('catalog')" class="inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary font-label py-gutter-xs">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          <span class="font-label text-label-lg">بازگشت به فروشگاه</span>
+        </button>
+        <section aria-label="شارژ کیف پول" class="flex flex-col gap-gutter-md mt-gutter-md">
+          <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">افزایش موجودی کیف پول</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">مبلغ را انتخاب کن؛ بعد از ثبت، شماره کارت در چت بات می‌آید. رسید را بفرست تا پس از تأیید ادمین، موجودی اضافه شود.</p>
+          <div class="grid grid-cols-2 gap-gutter-sm" id="topup-presets"></div>
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="topup-custom" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">یا مبلغ دلخواه (تومان)</label>
+            <input id="topup-custom" type="number" min="10000" inputmode="numeric" placeholder="مثلاً 200000" class="w-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-sm text-body-md font-body text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant focus:border-light-primary dark:focus:border-dark-primary focus:ring-0">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">حداقل ۱۰٬۰۰۰ تومان</span>
+          </div>
+          <button id="confirm-topup-btn" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label hover:bg-light-primary dark:hover:bg-dark-primary hover:text-light-on-primary dark:hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+            <span class="font-label text-label-lg">ثبت درخواست شارژ</span>
+          </button>
+        </section>
+      </div>
+
+      <!-- ============ VIEW: ORDERS ============ -->
+      <div class="view hidden" id="view-orders">
+        <section aria-label="سفارش‌های من" class="flex flex-col gap-gutter-md">
+          <h1 class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface">سفارش‌های من</h1>
+          <div class="rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">سفارش‌ها و وضعیتشان (در انتظار رسید، پرداخت‌شده، تحویل‌شده) در چت بات ثبت می‌شود. با دکمه زیر، لیست ۱۰ سفارش آخرت در چت بات برایت می‌آید.</p>
+            <button type="button" onclick="sendToBot({action:'orders'})" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label hover:bg-light-primary dark:hover:bg-dark-primary hover:text-light-on-primary dark:hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+              <span class="font-label text-label-lg">مشاهده سفارش‌ها در چت بات</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <!-- ============ VIEW: SUPPORT ============ -->
+      <div class="view hidden" id="view-support">
+        <section aria-label="گفتگوی آنلاین">
+          <article class="w-full rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-primary/40 dark:border-dark-primary/40 p-gutter-lg flex flex-col gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-sm">
+              <span class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-md bg-success text-on-success">
+                <span class="font-label text-label-sm">پشتیبانی آنلاین</span>
+              </span>
+              <span class="font-body text-body-sm text-light-primary dark:text-dark-primary">پاسخگویی در تلگرام</span>
+            </header>
+            <div class="flex flex-col gap-gutter-xs">
+              <h1 class="font-headline text-headline-lg-mobile text-light-on-surface dark:text-dark-on-surface">نیاز به راهنمایی دارید؟</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">تیم آبان استور برای انتخاب اشتراک، پیگیری سفارش و شارژ کیف پول کنار شماست.</p>
+            </div>
+            <button type="button" onclick="sendToBot({action:'support'})" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label hover:bg-light-primary dark:hover:bg-dark-primary hover:text-light-on-primary dark:hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span class="font-label text-label-lg">گفتگو با پشتیبانی تلگرام</span>
+            </button>
+          </article>
+        </section>
+        <section aria-label="سوالات متداول" class="flex flex-col gap-gutter-md mt-section">
+          <h2 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">سوالات متداول</h2>
+          <div class="flex flex-col gap-gutter-sm" id="faq-list"></div>
+        </section>
+      </div>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="ناوبری اصلی" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-sm">
+      <div class="grid grid-cols-3 items-center gap-gutter-sm">
+        <button type="button" data-nav="catalog" onclick="showView('catalog')" class="nav-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-headline-lg-mobile" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">storefront</span>
+          <span class="font-label text-label-sm">فروشگاه</span>
+        </button>
+        <button type="button" data-nav="orders" onclick="showView('orders')" class="nav-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-lg-mobile" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-sm">سفارش‌های من</span>
+        </button>
+        <button type="button" data-nav="support" onclick="showView('support')" class="nav-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+          <span class="font-label text-label-sm">پشتیبانی</span>
+        </button>
+      </div>
+    </nav>
+
+  </div>
+
+<script>
+const PRODUCTS = [{"key": "chatgpt_plus_1m", "category": "ai", "name": "ChatGPT Plus — یک‌ماهه", "price": 850000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "psychology", "badge": "پرفروش"}, {"key": "chatgpt_plus_3m", "category": "ai", "name": "ChatGPT Plus — سه‌ماهه", "price": 2300000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "psychology", "badge": ""}, {"key": "claude_pro_1m", "category": "ai", "name": "Claude Pro — یک‌ماهه", "price": 950000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "smart_toy", "badge": ""}, {"key": "gemini_1m", "category": "ai", "name": "Gemini Advanced — یک‌ماهه", "price": 700000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "auto_awesome", "badge": ""}, {"key": "canva_pro_1m", "category": "design", "name": "Canva Pro — یک‌ماهه", "price": 180000, "description": "دعوت به تیم • تحویل سریع", "icon": "palette", "badge": ""}, {"key": "canva_pro_1y", "category": "design", "name": "Canva Pro — یک‌ساله", "price": 1500000, "description": "دعوت به تیم • تحویل سریع", "icon": "palette", "badge": ""}, {"key": "capcut_pro_1m", "category": "design", "name": "CapCut Pro — یک‌ماهه", "price": 220000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "movie", "badge": ""}, {"key": "spotify_1m", "category": "fun", "name": "Spotify Premium — یک‌ماهه", "price": 250000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "music_note", "badge": ""}, {"key": "youtube_1m", "category": "fun", "name": "YouTube Premium — یک‌ماهه", "price": 280000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "play_circle", "badge": ""}, {"key": "netflix_1m", "category": "fun", "name": "Netflix — یک‌ماهه", "price": 320000, "description": "اکانت اشتراکی • تحویل ۱ تا ۳ ساعت", "icon": "tv", "badge": ""}];
+const TOPUP_PRESETS = [100000, 200000, 500000, 1000000];
+const CATEGORY_NAMES = {ai:'هوش مصنوعی', design:'طراحی و ویدیو', fun:'سرگرمی و موزیک'};
+const FAQ = [
+  ['خرید چطور انجام می‌شود؟', 'محصول را انتخاب کن؛ با کیف پول پرداخت کن یا کارت‌به‌کارت و رسید را در چت بات بفرست تا ادمین تأیید کند.'],
+  ['تحویل سفارش چقدر طول می‌کشد؟', 'معمولاً ۱ تا ۳ ساعت پس از تأیید پرداخت؛ ادمین اشتراک را در همین چت تلگرام تحویل می‌دهد.'],
+  ['کیف پول چطور شارژ می‌شود؟', 'از بخش «افزایش موجودی» مبلغ را انتخاب کن، کارت‌به‌کارت پرداخت کن و رسید را بفرست؛ پس از تأیید ادمین، موجودی اضافه می‌شود.'],
+  ['اگر پرداختم تأیید نشد چه کار کنم؟', 'از همین بخش پشتیبانی پیام بده یا در چت بات بنویس؛ ادمین بررسی می‌کند.']
+];
+
+const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+const fmt = n => fa(Number(n).toLocaleString('en-US'));
+const byId = id => document.getElementById(id);
+const tg = (window.Telegram && Telegram.WebApp) ? Telegram.WebApp : null;
+
+let walletBalance = null;   // from ?b= (fresh at open time, passed by the bot)
+let currentKey = null;
+let payMethod = 'wallet';
+let topupAmount = TOPUP_PRESETS[0];
+let activeCategory = 'all';
+
+function sendToBot(payload) {
+  if (!tg || typeof tg.sendData !== 'function') {
+    byId('tg-warning').classList.remove('hidden');
+    window.scrollTo(0, 0);
+    return;
+  }
+  tg.sendData(JSON.stringify(payload));
+  setTimeout(() => { try { tg.close(); } catch (e) {} }, 300);
+}
+
+function showView(id) {
+  document.querySelectorAll('.view').forEach(v => v.classList.add('hidden'));
+  byId('view-' + id).classList.remove('hidden');
+  const navMap = {catalog:'catalog', detail:'catalog', checkout:'catalog', topup:'catalog', orders:'orders', support:'support'};
+  document.querySelectorAll('.nav-btn').forEach(b => {
+    const active = b.dataset.nav === navMap[id];
+    b.classList.toggle('text-light-primary', active);
+    b.classList.toggle('dark:text-dark-primary', active);
+    b.classList.toggle('text-light-on-surface-variant', !active);
+    b.classList.toggle('dark:text-dark-on-surface-variant', !active);
+    b.querySelector('.material-symbols-outlined').style.fontVariationSettings = active ? "'FILL' 1" : "'FILL' 0";
+  });
+  window.scrollTo(0, 0);
+}
+
+/* ---------- catalog ---------- */
+function productCard(p) {
+  const badge = p.badge ? `<span class="shrink-0 inline-flex items-center px-gutter-sm py-gutter-xs rounded-md bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container"><span class="font-label text-label-sm">${p.badge}</span></span>` : '';
+  return `<article data-category="${p.category}" data-title="${p.name}" class="product-card w-full rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+    <header class="flex items-start justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md">
+        <div class="w-11 h-11 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-headline-lg-mobile text-light-primary dark:text-dark-primary" aria-hidden="true">${p.icon}</span>
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">${p.name}</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">${CATEGORY_NAMES[p.category]} • ${p.description}</p>
+        </div>
+      </div>${badge}
+    </header>
+    <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="flex items-baseline gap-gutter-xs">
+        <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface tabular-nums">${fmt(p.price)}</span>
+        <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">تومان</span>
+      </div>
+      <button type="button" onclick="openDetail('${p.key}')" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label hover:bg-light-primary dark:hover:bg-dark-primary hover:text-light-on-primary dark:hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+        <span class="font-label text-label-lg">مشاهده</span>
+      </button>
+    </footer>
+  </article>`;
+}
+
+function renderCatalog() {
+  byId('products-grid').innerHTML = PRODUCTS.map(productCard).join('');
+  filterProducts();
+}
+
+function filterProducts() {
+  const query = (byId('search-input').value || '').trim();
+  let visible = 0;
+  document.querySelectorAll('.product-card').forEach(card => {
+    const okCat = activeCategory === 'all' || card.dataset.category === activeCategory;
+    const okQ = !query || card.dataset.title.includes(query);
+    card.classList.toggle('hidden', !(okCat && okQ));
+    if (okCat && okQ) visible += 1;
+  });
+  byId('product-count-label').textContent = fa(visible) + ' سرویس فعال';
+}
+
+/* ---------- detail / checkout ---------- */
+function openDetail(key) {
+  const p = PRODUCTS.find(x => x.key === key);
+  if (!p) return;
+  currentKey = key;
+  byId('detail-icon').textContent = p.icon;
+  byId('detail-name').textContent = p.name;
+  byId('detail-desc').textContent = CATEGORY_NAMES[p.category] + ' • ' + p.description;
+  byId('detail-price').textContent = fmt(p.price);
+  const feats = [p.description, 'پرداخت با کیف پول یا کارت‌به‌کارت + ارسال رسید', 'تحویل و پشتیبانی در همین چت تلگرام'];
+  byId('detail-features').innerHTML = feats.map(f =>
+    `<li class="flex items-center gap-gutter-md"><span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary shrink-0" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span><span class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">${f}</span></li>`).join('');
+  byId('detail-buy-btn').onclick = () => openCheckout(key);
+  showView('detail');
+}
+
+function openCheckout(key) {
+  const p = PRODUCTS.find(x => x.key === key);
+  if (!p) return;
+  currentKey = key;
+  byId('checkout-name').textContent = p.name;
+  byId('checkout-price').textContent = fmt(p.price) + ' تومان';
+  byId('checkout-total').textContent = fmt(p.price);
+  byId('confirm-buy-label').textContent = 'ثبت سفارش — ' + fmt(p.price) + ' تومان';
+  const note = byId('wallet-note');
+  if (walletBalance !== null && walletBalance < p.price) {
+    note.textContent = 'موجودی کیف پول (' + fmt(walletBalance) + ' تومان) کمتر از قیمت است؛ یا کیف پول را شارژ کن یا کارت‌به‌کارت را انتخاب کن.';
+    note.classList.remove('hidden');
+  } else {
+    note.classList.add('hidden');
+  }
+  if (walletBalance !== null) {
+    byId('wallet-sub').textContent = 'موجودی فعلی: ' + fmt(walletBalance) + ' تومان';
+  }
+  showView('checkout');
+}
+
+function selectPay(method) {
+  payMethod = method;
+  document.querySelectorAll('.payment-option').forEach(o => {
+    const sel = o.dataset.method === method;
+    o.setAttribute('aria-checked', String(sel));
+    const icon = o.querySelector('.payment-check');
+    if (sel) {
+      o.className = 'payment-option w-full rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border-2 border-light-primary dark:border-dark-primary p-gutter-md flex items-center justify-between gap-gutter-md text-right transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary';
+      if (icon) { icon.textContent = 'check_circle'; icon.className = 'payment-check material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary shrink-0'; icon.style.fontVariationSettings = "'FILL' 1"; }
+    } else {
+      o.className = 'payment-option w-full rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md text-right hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary';
+      if (icon) { icon.textContent = 'radio_button_unchecked'; icon.className = 'payment-check material-symbols-outlined text-title-lg text-light-outline-variant dark:text-dark-outline-variant shrink-0'; icon.style.fontVariationSettings = "'FILL' 0"; }
+    }
+  });
+}
+
+/* ---------- topup ---------- */
+function renderTopup() {
+  byId('topup-presets').innerHTML = TOPUP_PRESETS.map(a =>
+    `<button type="button" data-amount="${a}" class="topup-preset rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col items-center gap-gutter-xs text-center hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary">
+      <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">${fmt(a)}</span>
+      <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">تومان</span>
+    </button>`).join('');
+  document.querySelectorAll('.topup-preset').forEach(btn => {
+    btn.addEventListener('click', () => {
+      topupAmount = parseInt(btn.dataset.amount, 10);
+      byId('topup-custom').value = '';
+      document.querySelectorAll('.topup-preset').forEach(b => {
+        const sel = b === btn;
+        b.classList.toggle('border-2', sel);
+        b.classList.toggle('border-light-primary', sel);
+        b.classList.toggle('dark:border-dark-primary', sel);
+        b.classList.toggle('bg-light-surface-container-high', sel);
+        b.classList.toggle('dark:bg-dark-surface-container-high', sel);
+      });
+    });
+  });
+  document.querySelectorAll('.topup-preset')[0].click();
+}
+
+/* ---------- FAQ ---------- */
+function renderFaq() {
+  byId('faq-list').innerHTML = FAQ.map(([q, a], i) => `
+    <div class="faq-item rounded-md bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden">
+      <button type="button" aria-expanded="${i === 0}" class="faq-toggle w-full p-gutter-md flex items-center justify-between gap-gutter-md text-right hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+        <span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">${q}</span>
+        <span class="faq-icon material-symbols-outlined text-title-lg ${i === 0 ? 'text-light-primary dark:text-dark-primary' : 'text-light-on-surface-variant dark:text-dark-on-surface-variant'} shrink-0" aria-hidden="true">${i === 0 ? 'expand_less' : 'expand_more'}</span>
+      </button>
+      <div class="faq-body ${i === 0 ? '' : 'hidden'} px-gutter-md pb-gutter-md">
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">${a}</p>
+      </div>
+    </div>`).join('');
+  document.querySelectorAll('.faq-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.closest('.faq-item');
+      const body = item.querySelector('.faq-body');
+      const icon = btn.querySelector('.faq-icon');
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', String(!expanded));
+      body.classList.toggle('hidden', expanded);
+      icon.textContent = expanded ? 'expand_more' : 'expand_less';
+    });
+  });
+}
+
+/* ---------- init ---------- */
+(function init() {
+  try {
+    if (tg) { tg.ready(); tg.expand(); }
+    else { byId('tg-warning').classList.remove('hidden'); }
+  } catch (e) { byId('tg-warning').classList.remove('hidden'); }
+
+  const params = new URLSearchParams(window.location.search);
+  const b = params.get('b');
+  if (b !== null && /^\d+$/.test(b)) {
+    walletBalance = parseInt(b, 10);
+    byId('wallet-balance').textContent = fmt(walletBalance);
+  } else {
+    byId('wallet-balance').textContent = '—';
+  }
+
+  renderCatalog();
+  renderTopup();
+  renderFaq();
+
+  byId('search-input').addEventListener('input', filterProducts);
+  byId('store-search-form').addEventListener('submit', e => { e.preventDefault(); filterProducts(); });
+
+  document.querySelectorAll('.category-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      activeCategory = chip.dataset.category || 'all';
+      document.querySelectorAll('.category-chip').forEach(c => {
+        const sel = c === chip;
+        c.setAttribute('aria-pressed', String(sel));
+        c.className = sel
+          ? 'category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container font-label transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary'
+          : 'category-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface-container dark:bg-dark-surface-container text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high hover:text-light-on-surface dark:hover:text-dark-on-surface font-label transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary dark:focus-visible:ring-dark-primary';
+      });
+      filterProducts();
+    });
+  });
+
+  document.querySelectorAll('.payment-option').forEach(o => {
+    o.addEventListener('click', () => selectPay(o.dataset.method));
+  });
+
+  byId('confirm-buy-btn').addEventListener('click', () => {
+    if (!currentKey) return;
+    sendToBot({action: 'buy', product_key: currentKey, pay: payMethod});
+  });
+
+  byId('confirm-topup-btn').addEventListener('click', () => {
+    const custom = byId('topup-custom').value.trim();
+    let amount = topupAmount;
+    if (custom) {
+      amount = parseInt(custom.replace(/[^\d]/g, ''), 10);
+      if (!amount || amount < 10000) { byId('topup-custom').focus(); return; }
+    }
+    sendToBot({action: 'topup', amount: amount});
+  });
+
+  // theme toggle (Stitch behavior, default dark)
+  const root = document.documentElement;
+  const themeBtn = byId('theme-toggle-btn');
+  const themeIcon = byId('theme-toggle-icon');
+  function syncIcon() { if (themeIcon) themeIcon.textContent = root.classList.contains('dark') ? 'light_mode' : 'dark_mode'; }
+  try {
+    const saved = localStorage.getItem('aban-theme');
+    if (saved === 'light') root.classList.remove('dark');
+    else if (saved === 'dark') root.classList.add('dark');
+  } catch (e) {}
+  syncIcon();
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const isDark = root.classList.toggle('dark');
+    try { localStorage.setItem('aban-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+    syncIcon();
+  });
+})();
+</script>
+
+</body>
+</html>
