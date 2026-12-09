@@ -176,8 +176,67 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main class="flex-1 px-page-margin pt-gutter-lg pb-28 flex flex-col gap-section">
 
+
+      <!-- ============ VIEW: HOME ============ -->
+      <div class="view" id="view-home">
+        <!-- Hero -->
+        <section aria-label="معرفی سرویس‌ها">
+          <article class="relative w-full rounded-lg overflow-hidden border border-dark-primary/40 bg-dark-surface-container-lowest">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB8MWvtrckfWn-mktzWFlRuYsaBbgAN0oSN_RI4Z8yqzOCUvuqJu81WpphmL5HFDF7VCfvy_yVL4zzSYyQTep4d4xajN6scA1nwafOndTGdYxVwaiNv_XjNSDsOPwHQ6jgW_mx8Y6aiiQJhydkyAS0f1xbuzdld0-JK9vvU4YfAZbm0BDaC3oA506X2ma7ZkUXE1mYY7DBKfBAn8EymJJP89L-l5lYdBY36vi34XFWb3tJi_u08BGyzmAA" alt="سپر امنیتی و امواج هوش مصنوعی آبان استور" class="w-full h-56 object-cover">
+            <div class="absolute inset-0 bg-gradient-to-l from-dark-surface-container-lowest/95 via-dark-surface-container-lowest/80 to-dark-surface-container-lowest/35 p-gutter-lg flex flex-col justify-between">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-md bg-dark-secondary-container text-dark-on-secondary-container">
+                  <span class="font-label text-label-sm">تحویل آنی • گارانتی کامل</span>
+                </span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm max-w-[85%]">
+                <h1 class="font-headline text-headline-lg-mobile text-dark-on-surface text-balance">اشتراک‌های هوش مصنوعی، یک‌جا</h1>
+                <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty">فعال‌سازی قانونی اکانت‌های هوش مصنوعی با تحویل فوری در ربات تلگرام.</p>
+                <div class="pt-gutter-xs">
+                  <button type="button" onclick="showView('catalog')" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-dark-primary-container text-dark-on-primary-container font-label hover:bg-dark-primary hover:text-dark-on-primary active:scale-95 transition-colors duration-state-change">
+                    <span class="font-label text-label-lg">مشاهده همه اشتراک‌ها</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- Popular AI -->
+        <section aria-label="سرویس‌های هوش مصنوعی" class="flex flex-col gap-gutter-md mt-section">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">هوش مصنوعی‌های محبوب</h2>
+            <button type="button" onclick="showView('catalog')" class="inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary">
+              <span class="font-label text-label-sm">همه</span>
+            </button>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-sm items-stretch">
+          <button type="button" onclick="openDetail('chatgpt_plus_1m')" class="h-full rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col items-center justify-between text-center gap-gutter-sm hover:border-light-primary dark:hover:border-dark-primary hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change"><div class="w-12 h-12 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center text-light-on-surface dark:text-dark-on-surface"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.282 9.821a5.985 5.985 0 0 0-.516-4.91 6.046 6.046 0 0 0-6.51-2.9A6.065 6.065 0 0 0 4.981 4.18a5.985 5.985 0 0 0-3.998 2.9 6.046 6.046 0 0 0 .743 7.097 5.98 5.98 0 0 0 .51 4.911 6.051 6.051 0 0 0 6.515 2.9A5.985 5.985 0 0 0 13.26 24a6.056 6.056 0 0 0 5.772-4.206 5.99 5.99 0 0 0 3.997-2.9 6.056 6.056 0 0 0-.747-7.073zM13.26 22.43a4.476 4.476 0 0 1-2.876-1.04l.141-.081 4.779-2.758a.795.795 0 0 0 .392-.681v-6.737l2.02 1.168a.071.071 0 0 1 .038.052v5.583a4.504 4.504 0 0 1-4.494 4.494zM3.6 18.304a4.47 4.47 0 0 1-.535-3.014l.142.085 4.783 2.759a.771.771 0 0 0 .78 0l5.843-3.369v2.332a.08.08 0 0 1-.033.062L9.74 19.95a4.5 4.5 0 0 1-6.14-1.646zM2.34 7.896a4.485 4.485 0 0 1 2.366-1.973V11.6a.766.766 0 0 0 .388.676l5.815 3.355-2.02 1.168a.076.076 0 0 1-.071 0l-4.83-2.786A4.504 4.504 0 0 1 2.34 7.872zm16.597 3.855l-5.833-3.387L15.119 7.2a.076.076 0 0 1 .071 0l4.83 2.791a4.494 4.494 0 0 1-.676 8.105v-5.678a.79.79 0 0 0-.407-.667zm2.01-3.023l-.141-.085-4.774-2.782a.776.776 0 0 0-.785 0L9.409 9.23V6.897a.066.066 0 0 1 .028-.061l4.83-2.787a4.5 4.5 0 0 1 6.68 4.66zm-12.64 4.135l-2.02-1.164a.08.08 0 0 1-.038-.057V6.075a4.5 4.5 0 0 1 7.375-3.453l-.142.08L8.704 5.46a.795.795 0 0 0-.393.681zm1.097-2.365l2.602-1.5 2.607 1.5v2.999l-2.597 1.5-2.607-1.5z"></path></svg></div><div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" dir="ltr">ChatGPT</span><span class="font-body text-body-sm text-light-primary dark:text-dark-primary tabular-nums">شروع از ۸۵۰,۰۰۰ تومان</span></div></button>
+          <button type="button" onclick="openDetail('gemini_1m')" class="h-full rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col items-center justify-between text-center gap-gutter-sm hover:border-light-primary dark:hover:border-dark-primary hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change"><div class="w-12 h-12 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center text-light-primary dark:text-dark-primary"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C12.4 7.3 16.7 11.6 22 12C16.7 12.4 12.4 16.7 12 22C11.6 16.7 7.3 12.4 2 12C7.3 11.6 11.6 7.3 12 2Z"></path></svg></div><div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" dir="ltr">Gemini</span><span class="font-body text-body-sm text-light-primary dark:text-dark-primary tabular-nums">شروع از ۷۰۰,۰۰۰ تومان</span></div></button>
+          <button type="button" onclick="openDetail('claude_pro_1m')" class="h-full rounded-lg bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col items-center justify-between text-center gap-gutter-sm hover:border-light-primary dark:hover:border-dark-primary hover:bg-light-surface-container-high dark:hover:bg-dark-surface-container-high transition-colors duration-state-change"><div class="w-12 h-12 rounded-md bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center text-light-tertiary dark:text-dark-tertiary"><svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 1.5l1.6 6.2 5.4-3.6-3.6 5.4 6.1 1.6-6.1 1.6 3.6 5.4-5.4-3.6L12 22.5l-1.6-6.2-5.4 3.6 3.6-5.4L2.5 12l6.1-1.6-3.6-5.4 5.4 3.6L12 1.5z"></path></svg></div><div class="flex flex-col gap-gutter-xs"><span class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface" dir="ltr">Claude</span><span class="font-body text-body-sm text-light-primary dark:text-dark-primary tabular-nums">شروع از ۹۵۰,۰۰۰ تومان</span></div></button>
+          </div>
+        </section>
+
+        <!-- Trust strip -->
+        <section aria-label="مزایای آبان استور" class="grid grid-cols-3 gap-gutter-sm mt-section">
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">bolt</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">تحویل آنی</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">verified_user</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">گارانتی کامل</span>
+          </div>
+          <div class="rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant p-gutter-md flex flex-col items-center text-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-lg text-light-primary dark:text-dark-primary" aria-hidden="true">support_agent</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface">پشتیبانی ۲۴/۷</span>
+          </div>
+        </section>
+      </div>
+
       <!-- ============ VIEW: CATALOG ============ -->
-      <div class="view" id="view-catalog">
+      <div class="view hidden" id="view-catalog">
         <!-- Wallet card -->
         <section aria-label="کیف پول" class="flex flex-col gap-gutter-md">
           <div class="w-full rounded-lg bg-light-surface-container-high dark:bg-dark-surface-container-high border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
@@ -395,9 +454,13 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Bottom Navigation Bar -->
     <nav aria-label="ناوبری اصلی" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-low dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant px-page-margin py-gutter-sm">
-      <div class="grid grid-cols-3 items-center gap-gutter-sm">
-        <button type="button" data-nav="catalog" onclick="showView('catalog')" class="nav-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary dark:text-dark-primary">
-          <span class="material-symbols-outlined text-headline-lg-mobile" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">storefront</span>
+      <div class="grid grid-cols-4 items-center gap-gutter-sm">
+        <button type="button" data-nav="home" onclick="showView('home')" class="nav-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-primary dark:text-dark-primary">
+          <span class="material-symbols-outlined text-headline-lg-mobile" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm">خانه</span>
+        </button>
+        <button type="button" data-nav="catalog" onclick="showView('catalog')" class="nav-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-headline-lg-mobile" aria-hidden="true">storefront</span>
           <span class="font-label text-label-sm">فروشگاه</span>
         </button>
         <button type="button" data-nav="orders" onclick="showView('orders')" class="nav-btn flex flex-col items-center justify-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface transition-colors duration-state-change">
@@ -435,40 +498,20 @@ let payMethod = 'wallet';
 let topupAmount = TOPUP_PRESETS[0];
 let activeCategory = 'all';
 
-function showSending() {
-  let el = document.getElementById('sending-overlay');
-  if (!el) {
-    el = document.createElement('div');
-    el.id = 'sending-overlay';
-    el.style.cssText = 'position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:rgba(15,20,24,.88);color:#fff;font-family:inherit;font-size:16px;font-weight:700;text-align:center;padding:24px;';
-    el.textContent = '⏳ در حال ارسال سفارش… لطفاً صبر کن';
-    document.body.appendChild(el);
-  }
-  el.style.display = 'flex';
-}
-
 function sendToBot(payload) {
   if (!tg || typeof tg.sendData !== 'function') {
     byId('tg-warning').classList.remove('hidden');
     window.scrollTo(0, 0);
     return;
   }
-  try { tg.sendData(JSON.stringify(payload)); }
-  catch (e) {
-    byId('tg-warning').classList.remove('hidden');
-    window.scrollTo(0, 0);
-    return;
-  }
-  // به تلگرام فرصت بده داده را بفرستد؛ بستن زودهنگام (۳۰۰ms قبلی)
-  // روی اتصال کند، ارسال را ناتمام می‌گذاشت و سفارش به بات نمی‌رسید.
-  showSending();
-  setTimeout(() => { try { tg.close(); } catch (e) {} }, 1500);
+  tg.sendData(JSON.stringify(payload));
+  setTimeout(() => { try { tg.close(); } catch (e) {} }, 300);
 }
 
 function showView(id) {
   document.querySelectorAll('.view').forEach(v => v.classList.add('hidden'));
   byId('view-' + id).classList.remove('hidden');
-  const navMap = {catalog:'catalog', detail:'catalog', checkout:'catalog', topup:'catalog', orders:'orders', support:'support'};
+  const navMap = {home:'home', catalog:'catalog', detail:'catalog', checkout:'catalog', topup:'catalog', orders:'orders', support:'support'};
   document.querySelectorAll('.nav-btn').forEach(b => {
     const active = b.dataset.nav === navMap[id];
     b.classList.toggle('text-light-primary', active);
@@ -645,6 +688,7 @@ function renderFaq() {
   renderCatalog();
   renderTopup();
   renderFaq();
+  showView('home');
 
   byId('search-input').addEventListener('input', filterProducts);
   byId('store-search-form').addEventListener('submit', e => { e.preventDefault(); filterProducts(); });
